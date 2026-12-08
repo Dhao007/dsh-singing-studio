@@ -1,6 +1,6 @@
 {
   "name": "dsh-singing-studio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "DSH 唱歌工作室：环境一键安装、RVC 音色训练、F0 分析与八度规划、RVC / SoulX-Singer 翻唱生成。",
   "exports": {
