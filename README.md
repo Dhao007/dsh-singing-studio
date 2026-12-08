@@ -29,23 +29,17 @@ DSH Web UI 插件：一键准备环境，训练 RVC 音色，分离人声，分�
 
 ### 安装插件
 
-#### 源码安装
-
-克隆源码后，在 DSH 中打开 **Plugins → Add plugin**，填入克隆目录的绝对路径：
-
-```bash
-git clone https://github.com/Dhao007/dsh-singing-studio.git
-```
-
-#### npm 包安装
-
-在 DSH 中打开 **Plugins → Add plugin**，填入 npm 包名：
-
+推荐方式1:
+在 DSH 中打开 **插件 → 添加插件 → 安装源选择中国大陆镜像源**，
 ```text
 dsh-singing-studio@0.1.1
 ```
 
-如果无法直接访问 npm 官方 Registry，可将 Registry 切换为「国内镜像（npmmirror）」后重试。
+方式2:
+源码安装,复制给 DSH 进行安装:
+```text
+帮我安装这个仓库，地址在：https://github.com/Dhao007/dsh-singing-studio，如果有冲突，请提前告知我。
+```
 
 ### 第一次使用
 
